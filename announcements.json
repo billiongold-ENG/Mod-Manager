@@ -2,15 +2,15 @@
   "schema": 1,
   "announcements": [
     {
-      "id": "v1.5.8-announcement-center",
-      "title": "v1.5.8 公告中心已上线",
+      "id": "v1.5.8-preview-release",
+      "title": "v1.5.8 预览版更新公告",
       "level": "important",
-      "publishedAt": "2026-12-20T13:18:00+08:00",
+      "publishedAt": "2026-12-20T13:27:00+08:00",
       "minVersion": "1.5.8",
       "channels": ["stable", "preview"],
-      "content": "模组管理器 v1.5.8 新增了「公告」入口。\n\n以后维护通知、新版本说明和重要提醒都会发布在这里：\n· 重要公告会在启动时自动弹出；\n· 左侧「公告」可以随时查看历史公告与未读数量；\n· 已读的公告不会反复打扰，公告内容更新后会重新提醒。\n\n公告以 GitHub 仓库中的 announcements.json 为准，离线时会显示最近一次成功获取的缓存。",
-      "link": "https://github.com/billiongold-ENG/Mod-Manager/releases",
-      "linkText": "查看最新发布"
+      "content": "各位玩家好，模组管理器 v1.5.8 预览版更新内容如下。\n\n【本次更新】\n1. 新增「公告」入口\n管理器左侧新增公告中心。每次启动会自动检查一次最新公告，不会在后台定时轮询；想获取最新内容时可以点「刷新」。有未读的重要通知时，启动后会弹出提醒。\n\n2. 已读与离线\n已读公告不会反复打扰，公告内容更新后会重新提醒。断网或 GitHub 暂时无法访问时，会显示最近一次成功获取的缓存。\n\n3. 数据保留\n更新只替换程序本体，已有游戏副本、模组包、已安装模组、页面和配置都会保留。\n\n感谢大家一直以来的支持。遇到问题或有建议，欢迎前往 GitHub 仓库反馈。",
+      "link": "https://github.com/billiongold-ENG/Mod-Manager",
+      "linkText": "前往 GitHub 仓库"
     }
   ]
 }
