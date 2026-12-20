@@ -2,6 +2,20 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "v1.5.11-map-scope-fix",
+      "title": "v1.5.11 地图插件分类修复公告",
+      "level": "important",
+      "publishedAt": "2026-12-20T17:30:00+08:00",
+      "minVersion": "1.5.9",
+      "channels": [
+        "stable",
+        "preview"
+      ],
+      "content": "各位玩家好，模组管理器 v1.5.11 已发布，修复 v1.5.10 中部分插件仍被分错页面的问题。\n\n【本次修复】\n1. 地图模组与无缝换场只归「自定义地图」\n这 6 个插件现在显示为「自定义地图·专用插件」，不会再出现在 V1 框架或 V2 框架页面，也不再算入公共 DLL。\n\n2. 识别依据\n按包内实际文件识别，改过名字的包也能正确分类；其他通用 DLL、声线、字体与基础补丁仍按公共组件显示。\n\n3. 已安装内容不受影响\n本版本不会移动、删除或重装模组。更新后重新打开管理器即可，如列表还是旧的，点一次「刷新」。",
+      "link": "https://github.com/billiongold-ENG/Mod-Manager/releases/tag/1.5.11",
+      "linkText": "查看 v1.5.11 更新"
+    },
+    {
       "id": "v1.5.10-hotfix",
       "title": "v1.5.10 修复版更新公告",
       "level": "important",
